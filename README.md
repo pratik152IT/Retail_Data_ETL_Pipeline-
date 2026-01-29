@@ -110,22 +110,6 @@ The dashboard includes:
 
 ---
 
-## 📁 Repository Structure
-
-Customer-Transaction-Performance-Project/
-│
-├── README.md
-├── Customer_Transaction_Analysis.ipynb
-├── customer_transaction_final.csv
-├── customer_pipeline.db
-├── requirements.txt
-├── images/
-│ ├── dashboard_overview.png
-│ ├── monthly_sales_trend.png
-│ ├── category_sales.png
-└── docs/
-└── Customer_Transaction_Project_Report.md
----
 
 ## 🚀 Outcome
 
@@ -136,7 +120,7 @@ This project demonstrates strong fundamentals in:
 - Decision Science (insight generation)
 - Business Intelligence (Tableau dashboards)
 
-The solution showcases an industry-aligned analytics workflow suitable for entry-level data analytics, data engineering, and decision science roles.
+
 
 ---
 
@@ -149,6 +133,5 @@ The solution showcases an industry-aligned analytics workflow suitable for entry
 
 ---
 
-⭐ If you find this project helpful, feel free to star the repository!
 
 
